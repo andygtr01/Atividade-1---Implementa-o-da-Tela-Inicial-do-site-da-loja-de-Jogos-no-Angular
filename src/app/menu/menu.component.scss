@@ -1,0 +1,30 @@
+.example-spacer {
+  flex: 1 1 auto;
+}
+
+/* No SCSS podemos colocar as regras dentro da toolbar */
+mat-toolbar {
+  a {
+    text-decoration: none;
+    color: white;
+    font-weight: 1.1rem;
+    margin-left: 10px;
+
+    /* Centraliza imagem e texto */
+    display: flex;
+    align-items: center;
+
+    img {
+      height: 70px;
+      width: 70px;
+      margin-right: 15px;
+    }
+    .example-spacer {
+    flex: 1 1 auto;
+  }
+  }
+
+  button {
+    margin-left: 10px;
+  }
+}

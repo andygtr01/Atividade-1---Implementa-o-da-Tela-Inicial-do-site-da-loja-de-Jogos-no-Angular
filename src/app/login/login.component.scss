@@ -1,0 +1,31 @@
+/* Centralização da página */
+:host {
+    display: block;
+    margin-top: 100px; /* Igual ao #section-login do original */
+}
+
+section {
+    max-width: 400px;
+    margin: 0 auto; /* Centraliza horizontalmente */
+    padding: 20px;
+
+    h2 {
+        text-align: center;
+        margin-bottom: 20px;
+    }
+}
+
+mat-card {
+    padding: 20px;
+}
+
+/* Campos ocupando 100% como no original */
+mat-form-field {
+    width: 100%;
+    margin-bottom: 10px;
+}
+
+button {
+    width: 100%;
+    margin-top: 10px;
+}

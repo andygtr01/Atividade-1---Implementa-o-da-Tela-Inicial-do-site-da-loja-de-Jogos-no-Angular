@@ -1,0 +1,53 @@
+/* Banner igual ao estilo.css */
+#section-banners {
+    img {
+        height: 500px; /* Altura exata do original */
+        object-fit: cover;
+    }
+}
+
+/* Título */
+#section-vendidos {
+    text-align: center;
+
+    h2 {
+        font-weight: bold;
+        padding: 20px;
+    }
+}
+
+/* Cards iguais ao estilo.css */
+.card-custom {
+    margin: 5px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    /* Imagem do card */
+    img[mat-card-image] {
+        height: 300px; /* Altura exata do original */
+        object-fit: cover; /* Garante que não distorça */
+        border-radius: 10px 10px 0 0;
+        width: 100%;
+    }
+
+    mat-card-content {
+        padding: 10px;
+
+        .card-title {
+            font-size: 1.25rem;
+            font-weight: 500;
+        }
+
+        /* Preço igual ao estilo.css */
+        .preco {
+            color: red;
+            font-size: 18px;
+            font-weight: bold;
+            margin-top: 10px;
+        }
+    }
+}
